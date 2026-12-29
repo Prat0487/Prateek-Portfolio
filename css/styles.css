@@ -327,11 +327,14 @@ a:hover {
 }
 
 .hero-photo {
-  width: min(52vw, 520px);
+  width: min(46vw, 440px);
   height: auto;
-  opacity: 0.55;
-  mix-blend-mode: luminosity;
-  filter: contrast(1.05) saturate(0.85);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 50%;
+  opacity: 0.72;
+  filter: contrast(1.04) saturate(0.95);
   mask-image: linear-gradient(90deg, transparent 0%, black 28%, black 75%, transparent 100%),
     linear-gradient(180deg, transparent 0%, black 18%, black 80%, transparent 100%);
   mask-composite: intersect;
